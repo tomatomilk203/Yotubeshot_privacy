@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - YouTube Shooting</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      line-height: 1.8;
+      color: #333;
+      background: #f5f5f5;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    .lang-switch {
+      text-align: right;
+      margin-bottom: 20px;
+    }
+    .lang-switch a {
+      display: inline-block;
+      padding: 8px 16px;
+      margin-left: 10px;
+      background: #ff0000;
+      color: white;
+      text-decoration: none;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+    .lang-switch a:hover {
+      background: #cc0000;
+    }
+    .lang-switch a.active {
+      background: #333;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 40px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    h1 {
+      font-size: 28px;
+      margin-bottom: 10px;
+      color: #ff0000;
+    }
+    .app-name {
+      font-size: 16px;
+      color: #666;
+      margin-bottom: 30px;
+      padding-bottom: 20px;
+      border-bottom: 2px solid #f0f0f0;
+    }
+    h2 {
+      font-size: 20px;
+      margin-top: 30px;
+      margin-bottom: 15px;
+      color: #222;
+      padding-left: 12px;
+      border-left: 4px solid #ff0000;
+    }
+    p, li {
+      margin-bottom: 12px;
+      color: #555;
+    }
+    ul {
+      padding-left: 24px;
+    }
+    .section {
+      margin-bottom: 25px;
+    }
+    .last-updated {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid #eee;
+      font-size: 14px;
+      color: #888;
+    }
+    .content {
+      display: none;
+    }
+    .content.active {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="lang-switch">
+      <a href="#" id="btn-ja" class="active" onclick="switchLang('ja'); return false;">日本語</a>
+      <a href="#" id="btn-en" onclick="switchLang('en'); return false;">English</a>
+    </div>
+
+    <div class="card">
+      <!-- 日本語版 -->
+      <div id="content-ja" class="content active">
+        <h1>プライバシーポリシー</h1>
+        <p class="app-name">YouTube Shooting（Chrome拡張機能）</p>
+
+        <div class="section">
+          <h2>はじめに</h2>
+          <p>本プライバシーポリシーは、Chrome拡張機能「YouTube Shooting」（以下「本拡張機能」）におけるユーザー情報の取り扱いについて説明します。</p>
+        </div>
+
+        <div class="section">
+          <h2>収集する情報</h2>
+          <p>本拡張機能は、<strong>個人を特定できる情報を一切収集しません。</strong></p>
+          <p>以下のゲームデータのみを、ユーザーのデバイス内（chrome.storage.local）に保存します：</p>
+          <ul>
+            <li>ゲームのハイスコア</li>
+            <li>ゲーム設定（難易度、音量など）</li>
+            <li>ゲーム内コイン数</li>
+            <li>解除済みスキン</li>
+            <li>実績の進捗状況</li>
+            <li>ゲーム統計（総プレイ数、撃破数など）</li>
+          </ul>
+        </div>
+
+        <div class="section">
+          <h2>外部サービスとの通信</h2>
+          <p>本拡張機能は、YouTube Data API v3を使用して動画のコメントを取得します。</p>
+          <p>取得したコメントデータは：</p>
+          <ul>
+            <li>ゲーム内で弾幕として表示するためにのみ使用されます</li>
+            <li>外部サーバーに送信されません</li>
+            <li>デバイス内に永続的に保存されません</li>
+          </ul>
+        </div>
+
+        <div class="section">
+          <h2>データの共有</h2>
+          <p>本拡張機能は、ユーザーのデータを第三者と共有、販売、転送することは一切ありません。</p>
+        </div>
+
+        <div class="section">
+          <h2>データの保存場所</h2>
+          <p>すべてのゲームデータは、ユーザーのデバイス内のみに保存されます。外部サーバーへの送信は行いません。</p>
+        </div>
+
+        <div class="section">
+          <h2>データの削除</h2>
+          <p>ユーザーは以下の方法でデータを削除できます：</p>
+          <ul>
+            <li>拡張機能のポップアップ内「設定」タブから「RESET ALL DATA」をクリック</li>
+            <li>拡張機能をアンインストール</li>
+          </ul>
+        </div>
+
+        <div class="section">
+          <h2>お子様のプライバシー</h2>
+          <p>本拡張機能は、13歳未満のお子様から意図的に個人情報を収集することはありません。</p>
+        </div>
+
+        <div class="section">
+          <h2>プライバシーポリシーの変更</h2>
+          <p>本プライバシーポリシーは予告なく変更される場合があります。重要な変更がある場合は、拡張機能の更新を通じてお知らせします。</p>
+        </div>
+
+        <div class="section">
+          <h2>お問い合わせ</h2>
+          <p>本プライバシーポリシーに関するご質問は、Chrome Web Storeの拡張機能ページからお問い合わせください。</p>
+        </div>
+
+        <p class="last-updated">最終更新日: 2025年1月20日</p>
+      </div>
+
+      <!-- English Version -->
+      <div id="content-en" class="content">
+        <h1>Privacy Policy</h1>
+        <p class="app-name">YouTube Shooting (Chrome Extension)</p>
+
+        <div class="section">
+          <h2>Introduction</h2>
+          <p>This Privacy Policy explains how the Chrome extension "YouTube Shooting" (hereinafter "the Extension") handles user information.</p>
+        </div>
+
+        <div class="section">
+          <h2>Information We Collect</h2>
+          <p>The Extension <strong>does not collect any personally identifiable information.</strong></p>
+          <p>The following game data is stored only on the user's device (chrome.storage.local):</p>
+          <ul>
+            <li>Game high scores</li>
+            <li>Game settings (difficulty, volume, etc.)</li>
+            <li>In-game coins</li>
+            <li>Unlocked skins</li>
+            <li>Achievement progress</li>
+            <li>Game statistics (total plays, kills, etc.)</li>
+          </ul>
+        </div>
+
+        <div class="section">
+          <h2>External Service Communication</h2>
+          <p>The Extension uses YouTube Data API v3 to fetch video comments.</p>
+          <p>The fetched comment data:</p>
+          <ul>
+            <li>Is used only to display as bullets in the game</li>
+            <li>Is not sent to any external servers</li>
+            <li>Is not permanently stored on the device</li>
+          </ul>
+        </div>
+
+        <div class="section">
+          <h2>Data Sharing</h2>
+          <p>The Extension does not share, sell, or transfer user data to any third parties.</p>
+        </div>
+
+        <div class="section">
+          <h2>Data Storage Location</h2>
+          <p>All game data is stored only on the user's device. No data is transmitted to external servers.</p>
+        </div>
+
+        <div class="section">
+          <h2>Data Deletion</h2>
+          <p>Users can delete their data by:</p>
+          <ul>
+            <li>Clicking "RESET ALL DATA" in the Settings tab of the extension popup</li>
+            <li>Uninstalling the extension</li>
+          </ul>
+        </div>
+
+        <div class="section">
+          <h2>Children's Privacy</h2>
+          <p>The Extension does not knowingly collect personal information from children under 13.</p>
+        </div>
+
+        <div class="section">
+          <h2>Changes to This Privacy Policy</h2>
+          <p>This Privacy Policy may be updated without notice. Significant changes will be communicated through extension updates.</p>
+        </div>
+
+        <div class="section">
+          <h2>Contact Us</h2>
+          <p>For questions about this Privacy Policy, please contact us through the extension page on Chrome Web Store.</p>
+        </div>
+
+        <p class="last-updated">Last Updated: January 20, 2025</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function switchLang(lang) {
+      document.getElementById('content-ja').classList.remove('active');
+      document.getElementById('content-en').classList.remove('active');
+      document.getElementById('btn-ja').classList.remove('active');
+      document.getElementById('btn-en').classList.remove('active');
+
+      document.getElementById('content-' + lang).classList.add('active');
+      document.getElementById('btn-' + lang).classList.add('active');
+    }
+  </script>
+</body>
+</html>
